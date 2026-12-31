@@ -1,4 +1,4 @@
-# PC梯子 | 12月25日19.4M/S|免费Clash节点/V2ray节点/Shadowrocket节点/Singbox节点/SSR节点节点推荐，在线Clash机场梯子购买推荐  更新时间 2026-12-25 10:44:10
+# PC梯子 | 12月31日21.1M/S|免费SSR节点/Shadowrocket节点/Singbox节点/Clash节点/V2ray节点节点推荐，在线Clash机场梯子购买推荐  更新时间 2026-12-31 11:29:53
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://pctizi.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://pctizi.github.io/uploads/2026/12/0-20261225.yaml
-- https://pctizi.github.io/uploads/2026/12/1-20261225.yaml
-- https://pctizi.github.io/uploads/2026/12/2-20261225.yaml
-- https://pctizi.github.io/uploads/2026/12/3-20261225.yaml
-- https://pctizi.github.io/uploads/2026/12/4-20261225.yaml
+- https://pctizi.github.io/uploads/2026/12/0-20261231.yaml
+- https://pctizi.github.io/uploads/2026/12/1-20261231.yaml
+- https://pctizi.github.io/uploads/2026/12/2-20261231.yaml
+- https://pctizi.github.io/uploads/2026/12/3-20261231.yaml
+- https://pctizi.github.io/uploads/2026/12/4-20261231.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://pctizi.github.io/uploads/2026/12/0-20261225.txt
-- https://pctizi.github.io/uploads/2026/12/1-20261225.txt
-- https://pctizi.github.io/uploads/2026/12/2-20261225.txt
-- https://pctizi.github.io/uploads/2026/12/3-20261225.txt
-- https://pctizi.github.io/uploads/2026/12/4-20261225.txt
+- https://pctizi.github.io/uploads/2026/12/0-20261231.txt
+- https://pctizi.github.io/uploads/2026/12/1-20261231.txt
+- https://pctizi.github.io/uploads/2026/12/2-20261231.txt
+- https://pctizi.github.io/uploads/2026/12/3-20261231.txt
+- https://pctizi.github.io/uploads/2026/12/4-20261231.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://pctizi.github.io/uploads/2026/12/20261225.json
+- https://pctizi.github.io/uploads/2026/12/20261231.json
 
 ## 更多Clash节点订阅 ：
 
